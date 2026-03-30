@@ -1,5 +1,5 @@
 /* ============================================
-   KHANAT GROUP — Premium Corporate Website
+   KANAT GROUP — Premium Corporate Website
    JavaScript — Interactions & Language Toggle
    ============================================ */
 
@@ -51,7 +51,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // Theme Toggle (Dark / Light)
     // ————————————————————————————————————
     const themeToggle = document.getElementById('themeToggle');
-    let currentTheme = localStorage.getItem('khanat-theme') || 'dark';
+    let currentTheme = localStorage.getItem('kanat-theme') || 'dark';
 
     // Apply saved theme on load
     document.documentElement.setAttribute('data-theme', currentTheme);
@@ -59,7 +59,7 @@ document.addEventListener('DOMContentLoaded', () => {
     themeToggle.addEventListener('click', () => {
         currentTheme = currentTheme === 'dark' ? 'light' : 'dark';
         document.documentElement.setAttribute('data-theme', currentTheme);
-        localStorage.setItem('khanat-theme', currentTheme);
+        localStorage.setItem('kanat-theme', currentTheme);
     });
 
 
@@ -126,9 +126,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
         // Update page title
         if (currentLang === 'fr') {
-            document.title = 'KHANAT Group — Import-Export Chine & Mali';
+            document.title = 'KANAT Group — Import-Export Chine & Mali';
         } else {
-            document.title = 'KHANAT Group — Import-Export China & Mali';
+            document.title = 'KANAT Group — Import-Export China & Mali';
         }
     }
 

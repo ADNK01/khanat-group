@@ -1,5 +1,5 @@
 /* ============================================
-   KHANAT GROUP — Premium Corporate Website
+   KANAT GROUP — Premium Corporate Website
    ============================================ */
 
 /* ---------- CSS Variables ---------- */
@@ -266,7 +266,7 @@ button {
     left: 0;
     right: 0;
     z-index: 1000;
-    padding: 20px 0;
+    padding: 16px 0;
     transition: all 0.4s var(--ease);
 }
 
@@ -292,7 +292,7 @@ button {
 }
 
 .nav__logo-img {
-    height: 64px;
+    height: 90px;
     width: auto;
 }
 
@@ -307,7 +307,7 @@ button {
 [data-theme="light"] .nav--scrolled .nav__logo-img--dark { display: block; }
 
 .nav--scrolled .nav__logo-img {
-    height: 52px;
+    height: 64px;
 }
 
 .nav__menu {
@@ -755,61 +755,54 @@ button {
     line-height: 1.7;
 }
 
-/* About Visual */
+/* About Visual — Stats Grid */
 .about__visual {
     position: relative;
 }
 
-.about__image-block {
-    position: relative;
-    background: linear-gradient(135deg, #0B1D3A 0%, #132B4F 100%);
-    border-radius: var(--radius-lg);
-    padding: 60px 40px;
-    min-height: 420px;
-    display: flex;
-    align-items: flex-end;
-    overflow: hidden;
+.about__stats-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
 }
 
-.about__image-block::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    right: 0;
-    width: 200px;
-    height: 200px;
-    background: radial-gradient(circle, rgba(201, 169, 110, 0.12) 0%, transparent 70%);
+.about__stat-box {
+    padding: 28px 24px;
+    background: var(--bg-section-alt);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    transition: all 0.3s var(--ease);
+    text-align: center;
 }
 
-.about__image-deco {
-    position: absolute;
-    top: 30px;
-    right: 30px;
-    width: 80px;
-    height: 80px;
-    border: 1px solid rgba(201, 169, 110, 0.2);
-    border-radius: var(--radius-sm);
+.about__stat-box:hover {
+    border-color: var(--border-color-hover);
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-md);
 }
 
-.about__stat-card {
-    position: relative;
-    z-index: 1;
+.about__stat-box i {
+    font-size: 32px;
+    color: var(--gold);
+    margin-bottom: 14px;
+    display: block;
 }
 
-.about__stat-number {
+.about__stat-value {
     display: block;
     font-family: var(--font-heading);
-    font-size: 32px;
+    font-size: 18px;
     font-weight: 600;
-    color: var(--gold);
-    margin-bottom: 8px;
+    color: var(--text-heading);
+    margin-bottom: 6px;
+    transition: color 0.4s var(--ease);
 }
 
-.about__stat-label {
+.about__stat-desc {
     display: block;
-    font-size: 15px;
-    color: var(--text-light-muted);
-    letter-spacing: 0.5px;
+    font-size: 13px;
+    color: var(--text-muted);
+    line-height: 1.5;
 }
 
 
@@ -1435,9 +1428,9 @@ button {
 }
 
 .footer__logo {
-    height: 56px;
+    height: 72px;
     width: auto;
-    margin-bottom: 20px;
+    margin-bottom: 24px;
 }
 
 /* Footer is always dark bg — show white logo */
@@ -1449,6 +1442,31 @@ button {
     color: var(--text-light-muted);
     line-height: 1.7;
     max-width: 300px;
+}
+
+.footer__socials {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.footer__socials a {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    font-size: 18px;
+    color: rgba(255, 255, 255, 0.6);
+    transition: all 0.3s var(--ease);
+}
+
+.footer__socials a:hover {
+    border-color: var(--gold);
+    color: var(--gold);
+    background: rgba(201, 169, 110, 0.08);
 }
 
 .footer__col h4 {
